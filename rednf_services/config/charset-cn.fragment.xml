@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fragment only: merge option/charset into the relevant ServerXml file.
+     Not a complete server configuration. No credentials or deployment. -->
+<option>
+  <charset type="chn" />
+</option>

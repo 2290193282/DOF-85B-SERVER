@@ -1,0 +1,59 @@
+#pragma once
+// Recovered code also compares errno to numeric Linux constants. Preserve
+// those values at the POSIX boundary; Win32/Winsock values stay in the backend.
+#undef EINPROGRESS
+#undef EALREADY
+#undef EWOULDBLOCK
+#undef ENOTSOCK
+#undef EADDRINUSE
+#undef EADDRNOTAVAIL
+#undef ENETDOWN
+#undef ENETUNREACH
+#undef ECONNABORTED
+#undef ECONNRESET
+#undef ENOBUFS
+#undef EISCONN
+#undef ENOTCONN
+#undef ETIMEDOUT
+#undef ECONNREFUSED
+#undef EHOSTUNREACH
+#undef EHOSTDOWN
+#undef EDESTADDRREQ
+#undef EPROTOTYPE
+#undef EPROTONOSUPPORT
+#undef ESOCKTNOSUPPORT
+#undef EPFNOSUPPORT
+#undef EAFNOSUPPORT
+#undef ESHUTDOWN
+#undef ETOOMANYREFS
+#undef EMSGSIZE
+#undef ENOPROTOOPT
+#undef ENOTSUP
+#define EINPROGRESS 115
+#define EALREADY 114
+#define EWOULDBLOCK EAGAIN
+#define ENOTSOCK 88
+#define EADDRINUSE 98
+#define EADDRNOTAVAIL 99
+#define ENETDOWN 100
+#define ENETUNREACH 101
+#define ECONNABORTED 103
+#define ECONNRESET 104
+#define ENOBUFS 105
+#define EISCONN 106
+#define ENOTCONN 107
+#define ETIMEDOUT 110
+#define ECONNREFUSED 111
+#define EHOSTUNREACH 113
+#define EHOSTDOWN 112
+#define EDESTADDRREQ 89
+#define EPROTOTYPE 91
+#define EPROTONOSUPPORT 93
+#define ESOCKTNOSUPPORT 94
+#define EPFNOSUPPORT 96
+#define EAFNOSUPPORT 97
+#define ESHUTDOWN 108
+#define ETOOMANYREFS 109
+#define EMSGSIZE 90
+#define ENOPROTOOPT 92
+#define ENOTSUP 95

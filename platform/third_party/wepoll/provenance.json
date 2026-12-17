@@ -1,0 +1,21 @@
+{
+  "tag": "v1.5.8",
+  "commit": "0598a791bf9cbbf480793d778930fc635b044980",
+  "files": [
+    {
+      "name": "wepoll.c",
+      "url": "https://raw.githubusercontent.com/piscisaureus/wepoll/0598a791bf9cbbf480793d778930fc635b044980/wepoll.c",
+      "sha256": "b89a91fa9b3b665c6d6cfaac807ed17831202187738284eb5a08514c2b4eaa3c"
+    },
+    {
+      "name": "wepoll.h",
+      "url": "https://raw.githubusercontent.com/piscisaureus/wepoll/0598a791bf9cbbf480793d778930fc635b044980/wepoll.h",
+      "sha256": "20aa8653cea63caf6f234f278f5681288cd3c5c27aeab6961151b362bf5e47e1"
+    },
+    {
+      "name": "LICENSE",
+      "url": "https://raw.githubusercontent.com/piscisaureus/wepoll/0598a791bf9cbbf480793d778930fc635b044980/LICENSE",
+      "sha256": "3e56262d2c0e9492f113089916ed624e98f88b31dfd6acae24ede59cdfda5a69"
+    }
+  ]
+}

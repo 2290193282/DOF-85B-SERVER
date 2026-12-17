@@ -1,0 +1,10 @@
+^D:\BAIDUNETDISKDOWNLOAD\12\DFSERVER\DFSERVER\DF_BRIDGE_R\.BUILD-PUBLIC-CHANNEL\CMAKEFILES\23EFDF3A5FEB472595747691521996AE\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/BaiduNetdiskDownload/12/dfserver/dfserver/df_bridge_r -BD:/BaiduNetdiskDownload/12/dfserver/dfserver/df_bridge_r/.build-public-channel --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/BaiduNetdiskDownload/12/dfserver/dfserver/df_bridge_r/.build-public-channel/df_bridge_r_restored.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

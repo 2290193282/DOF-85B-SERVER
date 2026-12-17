@@ -1,0 +1,19 @@
+Start testing: Sep 14 12:07 中国标准时间
+----------------------------------------------------------
+1/1 Testing: dfbridge_core
+1/1 Test: dfbridge_core
+Command: "D:/BaiduNetdiskDownload/12/dfserver/dfserver/df_bridge_r/.build-public-channel/Debug/dfbridge_tests.exe"
+Directory: D:/BaiduNetdiskDownload/12/dfserver/dfserver/df_bridge_r/.build-public-channel
+"dfbridge_core" start time: Sep 14 12:07 中国标准时间
+Output:
+----------------------------------------------------------
+dfbridge tests passed
+<end of output>
+Test time =   0.33 sec
+----------------------------------------------------------
+Test Passed.
+"dfbridge_core" end time: Sep 14 12:07 中国标准时间
+"dfbridge_core" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Sep 14 12:07 中国标准时间

@@ -1,0 +1,2 @@
+D:\BaiduNetdiskDownload\12\dfserver\dfserver\native\database-setup\publish\DatabaseSetup.pdb
+D:\BaiduNetdiskDownload\12\dfserver\dfserver\native\database-setup\publish\DatabaseSetup.exe
